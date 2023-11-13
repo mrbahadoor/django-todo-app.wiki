@@ -6,3 +6,9 @@
 
 ### Install django
 `pip install Django`
+
+**To verify installed packages**
+`pip freeze`
+
+### Start django project
+`django-admin startproject todo_main .`
