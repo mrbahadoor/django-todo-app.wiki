@@ -7,7 +7,7 @@
 ### Install django
 `pip install Django`
 
-**To verify installed packages**
+**To verify installed packages**<br/>
 `pip freeze`
 
 ### Start django project
