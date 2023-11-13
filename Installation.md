@@ -12,3 +12,6 @@
 
 ### Start django project
 `django-admin startproject todo_main .`
+
+### Launch django
+`python manage.py runserver`
