@@ -20,4 +20,4 @@
 `python manage.py migrate`
 
 ### Create superuser for admin page access
-`python manage.py createsuperuser`
+`winpty python manage.py createsuperuser`
