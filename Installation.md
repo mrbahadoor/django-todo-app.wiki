@@ -15,3 +15,6 @@
 
 ### Launch django
 `python manage.py runserver`
+
+### Run migration to access /admin page
+`python manage.py migrate`
