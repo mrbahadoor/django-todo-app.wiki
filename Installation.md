@@ -1,23 +1,23 @@
-### Create env
+###1. Create env
 `python -m venv env`
 
-### Activate env
+###2. Activate env
 `source env/scripts/activate`
 
-### Install django
+###3. Install django
 `pip install Django`
 
 **To verify installed packages**<br/>
 `pip freeze`
 
-### Start django project
+###4. Start django project
 `django-admin startproject todo_main .`
 
-### Launch django
+###5. Launch django
 `python manage.py runserver`
 
-### Run migration to access /admin page
+###6. Run migration to access /admin page
 `python manage.py migrate`
 
-### Create superuser for admin page access
+###7. Create superuser for admin page access
 `winpty python manage.py createsuperuser`
