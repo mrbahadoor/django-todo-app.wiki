@@ -20,5 +20,5 @@
 `python manage.py migrate`
 
 ### 7. Create superuser for admin page access
-`winpty python manage.py createsuperuser`
+`winpty python manage.py createsuperuser`<br/>
 winpty needed to prevent error "Superuser creation skipped due to not running in a TTY"
