@@ -18,3 +18,6 @@
 
 ### Run migration to access /admin page
 `python manage.py migrate`
+
+### Create superuser for admin page access
+`python manage.py createsuperuser`
