@@ -13,7 +13,7 @@
 In settings.py: <br/>
 `TEMPLATES = [`<br/>
    `{`<br/>
-      `'DIRS: ['templates']`<br/>
+      `'DIRS': ['templates']`<br/>
 
 
 
